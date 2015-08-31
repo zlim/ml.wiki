@@ -17,6 +17,7 @@ https://code.google.com/p/word2vec/
 * gensim (Cython)
 
 http://rare-technologies.com/deep-learning-with-word2vec-and-gensim/
+http://radimrehurek.com/2014/02/word2vec-tutorial/
 https://github.com/piskvorky/gensim/blob/develop/gensim/models/word2vec.py
 https://github.com/piskvorky/gensim/blob/develop/gensim/models/doc2vec.py
 
